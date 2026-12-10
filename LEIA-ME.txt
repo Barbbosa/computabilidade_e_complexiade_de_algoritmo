@@ -1,0 +1,6 @@
+Conteudo do pacote:
+- afd.py: simulador do AFD.
+- relatorio.md: documentacao da atividade.
+- evidencias/: seis imagens das execucoes de teste.
+
+Execute com: python afd.py
