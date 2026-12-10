@@ -28,7 +28,7 @@ A seta (→) indica o estado inicial e o asterisco (*) indica o estado de aceita
 
 ## 3. Como executar
 
-É necessário ter Python 3 instalado. No terminal, entre na pasta do arquivo e execute:
+É necessário ter Python 3 instalado. No terminal ou no Google Colab, entre na pasta do arquivo e execute:
 
 ```bash
 python afd.py
